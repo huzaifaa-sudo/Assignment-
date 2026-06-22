@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marks Counter</title>
+</head>
+<body>
+
+    <h1 id="marks">Marks: 50</h1>
+
+    <button id="addBtn">Add Bonus Marks</button>
+    <button id="deductBtn">Deduct Marks</button>
+
+    <script>
+        // Select elements using querySelector()
+        let marksHeading = document.querySelector("#marks");
+        let addButton = document.querySelector("#addBtn");
+        let deductButton = document.querySelector("#deductBtn");
+
+        let marks = 50;
+
+        // Function to add marks
+        function addMarks() {
+            marks += 5;
+            marksHeading.innerText = "Marks: " + marks;
+        }
+
+        // Function to deduct marks
+        function deductMarks() {
+            marks -= 5;
+            marksHeading.innerText = "Marks: " + marks;
+        }
+
+        // Attach events using addEventListener()
+        addButton.addEventListener("click", addMarks);
+        deductButton.addEventListener("click", deductMarks);
+    </script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Counter</title>
+</head>
+<body>
+
+    <h1 id="age">Age: 18</h1>
+
+    <button id="birthdayBtn">Birthday</button>
+    <button id="backBtn">Go Back One Year</button>
+
+    <script>
+        // Select elements
+        let ageHeading = document.querySelector("#age");
+        let birthdayButton = document.querySelector("#birthdayBtn");
+        let backButton = document.querySelector("#backBtn");
+
+        let age = 18;
+
+        // Function to increase age
+        function incrementAge() {
+            age++;
+            ageHeading.innerHTML = "Age: " + age;
+        }
+
+        // Function to decrease age
+        function decrementAge() {
+            age--;
+            ageHeading.innerHTML = "Age: " + age;
+        }
+
+        // Add event listeners
+        birthdayButton.addEventListener("click", incrementAge);
+        backButton.addEventListener("click", decrementAge);
+    </script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb</title>
+</head>
+
+<body>
+    <img src="https://media.istockphoto.com/id/523616495/photo/light-bulb.jpg?b=1&s=612x612&w=0&k=20&c=AO0z6_eLnoVnJ7VFMG_jqviAkaXiXQMvhTc5kamwwSI="
+        alt="Bulb is off" id="bulb" height="400" width="600" />
+    <button id="onOff">ON</button>
+</body>
+<script>
+
+    let on = "https://images.pexels.com/photos/28214102/pexels-photo-28214102.jpeg"
+    let off = "https://media.istockphoto.com/id/523616495/photo/light-bulb.jpg?b=1&s=612x612&w=0&k=20&c=AO0z6_eLnoVnJ7VFMG_jqviAkaXiXQMvhTc5kamwwSI="
+    let isBulbOn = false
+    let bulbImg = document.querySelector("#bulb")
+    let onOffButton = document.querySelector("#onOff")
+   
+    let onOff = () => {
+        if (isBulbOn) {
+            bulbImg.src = off
+            isBulbOn = false
+            onOffButton.innerHTML = "Turn On"
+        } else {
+            bulbImg.src = on
+            isBulbOn = true
+            onOffButton.innerHTML = "Turn Off"
+        }
+    }
+   
+   onOffButton.addEventListener('click', onOff)
+</script>
+
+</html>
